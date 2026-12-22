@@ -1,11 +1,12 @@
-+++
-date = "2019-05-21"
-title = "Gitlog Automagical Timesheet Filler Outer Redux"
-slug = "gitlog-automagical-timesheet-filler-outer-redux"
-layout = "blog"
-# tags = [ "bash", "terminal", "git", "timehack" ]
-+++
-I've been using variations on this script for several years to spit out my git commit log in a timesheet-friendly format, [initially just as a single command](https://blog.clixel.com/post/111391696763/daily-git-log-for-your-timesheet).
+---
+title: "Gitlog Automagical Timesheet Filler Outer Redux"
+date: 2019-05-21
+slug: "gitlog-automagical-timesheet-filler-outer-redux"
+aliases:
+  - /post/185038467168/gitlog-automagical-timesheet-filler-outer-redux/
+---
+
+I've been using variations on this script for several years to spit out my git commit log in a timesheet-friendly format, [initially just as a single command](https://blog.clixel.com/posts/daily-git-log-for-your-timesheet/).
 
 I've now refined it to a [li'l bash script](https://gist.github.com/natebeaty/b3edf108434a2d16cc600bd0686e92a8) that has a few extra tricks up its sleeve (updated yet again in 2025):
 

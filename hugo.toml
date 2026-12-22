@@ -1,0 +1,55 @@
+baseURL = "https://blog.clixel.com/"
+locale = "en-us"
+theme = "cactus"
+title = "Clixel Blog"
+copyright = "Nate Beaty"
+
+[module.hugoVersion]
+  min = "0.158.0"
+
+[services.rss]
+  limit = 20
+
+# Syntax highlighting is done client-side by highlight.js
+[markup.highlight]
+  codeFences = false
+
+[params]
+  description = "Wherein [Nate](https://natebeaty.com/) gets the geek out."
+  colortheme = "light" # dark, light, white, or classic
+  mainSections = ["posts"]
+  postsOnHomePage = 10
+  projectsUrl = "https://github.com/natebeaty"
+	logo = "images/logo-candy-inverted.png"
+  rss = true
+
+# Main nav
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+name = "Archive"
+url = "/posts"
+weight = 2
+
+#[[menu.main]]
+#name = "Tags"
+#url = "/tags"
+#weight = 3
+
+#[[menu.main]]
+#name = "About"
+#url = "/about"
+#weight = 4
+
+#[[params.social]]
+#  name = "github"
+#  link = "https://github.com/natebeaty"
+#[[params.social]]
+#  name = "email"
+#  link = "nate@clixel.com"
+#[[params.social]]
+#  name = "twitter"
+#  link = "https://twitter.com/natebeaty"

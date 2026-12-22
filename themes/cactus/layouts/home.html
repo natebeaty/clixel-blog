@@ -1,0 +1,35 @@
+{{ define "main" }}
+  <section id="about">
+  {{ if isset .Site.Params "description" }}
+    {{ .Site.Params.description | markdownify }}
+  {{ end }}
+  </section>
+
+  <section id="writing">
+    <span class="h1"><a href="{{ "posts/" | absURL }}">Blather</a></span>
+    <ul class="post-list">
+      {{ $posts := where site.RegularPages "Type" "in" site.MainSections }}
+      {{ range first (site.Params.postsOnHomePage | default 5) $posts.ByDate.Reverse }}
+        <li class="post-item">
+          <div class="meta"><time datetime="{{ time .Date }}" itemprop="datePublished">{{ .Date.Format (site.Params.dateFormat | default "2006-01-02") }}</time></div>
+          <span><a href="{{ .Permalink }}">{{ .Title | default "Untitled" }}</a></span>
+        </li>
+      {{ end }}
+      <li class="post-item">&nbsp;</li>
+      <li class="post-item"><div class="meta"></div><a href="{{ "posts/" | absURL }}">Archive</a></li>
+    </ul>
+  </section>
+
+  {{ with hugo.Data.projects }}
+  <section id="projects">
+    <span class="h1"><a href="{{ site.Params.projectsUrl }}">Projects</a></span>
+    <ul class="project-list">
+        {{ range .list }}
+        <li class="project-item">
+          <a href="{{ .url }}">{{ .name }}</a>: {{ .desc | markdownify }}
+        </li>
+        {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+{{ end }}
